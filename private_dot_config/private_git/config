@@ -1,0 +1,3 @@
+[hook "claude-subject-only"]
+	event = commit-msg
+	command = ~/.config/git/claude-subject-only.sh
